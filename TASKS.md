@@ -17,7 +17,7 @@ Não invente estas regras: pergunte antes de implementar.
 | | Card | Funcionalidade | Prioridade | Depende de |
 |---|---|---|---|---|
 | [x] | B01 Inicializar o projeto NestJS | Fundação | Alta | — |
-| [ ] | B02 MySQL com Docker e Prisma | Fundação | Alta | B01 |
+| [x] | B02 MySQL com Docker e Prisma | Fundação | Alta | B01 |
 | [ ] | B03 Schema: usuários, categorias, produtos e lotes | Fundação | Alta | B02 |
 | [ ] | B04 Schema: vendas, clientes, fiado, pendências e movimentações | Fundação | Alta | B03 |
 | [ ] | B05 Seed inicial | Fundação | Alta | B04 |
@@ -85,6 +85,7 @@ Criar o repositório do back-end com NestJS e TypeScript, com um módulo por dom
 **Prioridade:** Alta · **Depende de:** B01
 
 docker-compose com MySQL 8 para desenvolvimento e Prisma instalado, com um PrismaService injetável que conecta e desconecta junto com o ciclo de vida do Nest.
+O diagrama das entidades está em /docs/diagrams/database-diagram.png.
 
 **Critérios de aceite**
 - `docker compose up` sobe o MySQL com volume persistente
