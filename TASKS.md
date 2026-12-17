@@ -19,7 +19,7 @@ Não invente estas regras: pergunte antes de implementar.
 | [x] | B01 Inicializar o projeto NestJS | Fundação | Alta | — |
 | [x] | B02 MySQL com Docker e Prisma | Fundação | Alta | B01 |
 | [x] | B03 Schema: usuários, categorias, produtos e lotes | Fundação | Alta | B02 |
-| [ ] | B04 Schema: vendas, clientes, fiado, pendências e movimentações | Fundação | Alta | B03 |
+| [x] | B04 Schema: vendas, clientes, fiado, pendências e movimentações | Fundação | Alta | B03 |
 | [ ] | B05 Seed inicial | Fundação | Alta | B04 |
 | [ ] | B06 Validação e padrão de erros | Fundação | Alta | B01 |
 | [ ] | B07 Login com JWT | Autenticação | Alta | B05, B06 |
